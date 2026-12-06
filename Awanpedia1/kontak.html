@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontak — Awanpedia</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="logo" href="index.html">☁ Awanpedia</a>
+      <button class="menu-toggle" aria-label="Buka menu" aria-expanded="false">☰</button>
+      <nav class="nav-links"><a href="index.html">Beranda</a><a href="awan.html">Jenis Awan</a><a href="fenomena.html">Fenomena</a><a href="artikel.html">Artikel</a><a class="active" href="kontak.html">Kontak</a></nav>
+    </div>
+  </header>
+  <main>
+    <section class="container narrow page-head">
+      <p class="eyebrow">Kontak & saran</p>
+      <h1>Punya pertanyaan tentang langit?</h1>
+      <p class="lead">Kirim saran atau tuliskan topik atmosfer yang ingin kamu pelajari berikutnya.</p>
+    </section>
+    <section class="container narrow">
+      <form id="contact-form" class="contact-form">
+        <label for="name">Nama</label>
+        <input id="name" name="name" type="text" placeholder="Nama kamu" required minlength="2">
+        <label for="email">Alamat email</label>
+        <input id="email" name="email" type="email" placeholder="nama@contoh.com" required>
+        <label for="topic">Topik pesan</label>
+        <select id="topic" name="topic" required><option value="">Pilih topik</option><option>Usulan artikel</option><option>Koreksi informasi</option><option>Pertanyaan tentang awan</option><option>Saran website</option></select>
+        <label for="message">Pesan</label>
+        <textarea id="message" name="message" rows="5" placeholder="Tulis pesan kamu di sini..." required minlength="10"></textarea>
+        <button class="button" type="submit">Kirim</button>
+        <p id="form-status" class="form-status" aria-live="polite"></p>
+      </form>
+      <p class="note">Pesan akan disiapkan melalui WhatsApp. Periksa pesan, lalu tekan Kirim di WhatsApp untuk mengirimkannya.</p>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <p>© 2026 Awanpedia · Andika Rafi Hibatullah · Dibuat untuk pembelajaran</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

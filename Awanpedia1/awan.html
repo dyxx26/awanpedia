@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jenis Awan — Awanpedia</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="logo" href="index.html">☁ Awanpedia</a>
+      <button class="menu-toggle" aria-label="Buka menu" aria-expanded="false">☰</button>
+      <nav class="nav-links"><a href="index.html">Beranda</a><a class="active" href="awan.html">Jenis Awan</a><a href="fenomena.html">Fenomena</a><a href="artikel.html">Artikel</a><a href="kontak.html">Kontak</a></nav>
+    </div>
+  </header>
+  <main>
+    <section class="container page-head">
+      <p class="eyebrow">Panduan visual</p>
+      <h1>Kenali penghuni langit.</h1>
+      <p class="lead">Cari awan yang ingin kamu pelajari.</p>
+      <input id="cloud-search" class="search" type="search" placeholder="Cari nama atau ciri awan..." aria-label="Cari jenis awan">
+    </section>
+    <section class="container">
+      <div class="card-grid three" id="cloud-grid">
+      <article class="card cloud-card" data-search="cirrus tinggi tipis serat bulu kristal es">
+        <img src="media/langit-biru.jpg" alt="Awan tipis di langit">
+        <div class="card-body"><span class="tag">Awan tinggi</span><h2>Cirrus</h2><p>Awan tipis seperti serat atau bulu, umumnya tersusun dari kristal es.</p>
+        <details><summary>Pelajari lebih lanjut</summary><p>Cirrus sering tampak putih dan berserabut. Bentuknya dapat berubah mengikuti angin di lapisan atmosfer atas.</p></details></div>
+      </article>
+      <article class="card cloud-card" data-search="cirrocumulus tinggi kecil gumpalan sisik ikan">
+        <img src="media/awan-putih.jpg" alt="Gumpalan awan kecil">
+        <div class="card-body"><span class="tag">Awan tinggi</span><h2>Cirrocumulus</h2><p>Gumpalan awan kecil yang sering tersusun dalam pola berulang seperti riak.</p>
+        <details><summary>Pelajari lebih lanjut</summary><p>Butiran kecilnya dapat tampak seperti sisik ikan dari kejauhan. Awan ini biasanya tidak menghasilkan hujan yang mencapai permukaan.</p></details></div>
+      </article>
+      <article class="card cloud-card" data-search="cirrostratus tinggi selaput halo matahari bulan">
+        <img src="media/cirrostratus.jpg" alt="Langit dengan selaput awan">
+        <div class="card-body"><span class="tag">Awan tinggi</span><h2>Cirrostratus</h2><p>Selaput awan tipis yang menyebar luas dan kadang membuat halo.</p>
+        <details><summary>Pelajari lebih lanjut</summary><p>Halo dapat terbentuk ketika cahaya Matahari atau Bulan dibiaskan oleh kristal es di awan.</p></details></div>
+      </article>
+      <article class="card cloud-card" data-search="altocumulus menengah gumpalan putih abu abu">
+        <img src="media/altocumulus.jpg" alt="Awan bergumpal di langit">
+        <div class="card-body"><span class="tag">Awan menengah</span><h2>Altocumulus</h2><p>Gumpalan awan berukuran sedang, putih atau kelabu, tersusun berkelompok.</p>
+        <details><summary>Pelajari lebih lanjut</summary><p>Awan ini bisa hadir sebagai lapisan atau kelompok yang terpisah. Bentuknya beragam sesuai kondisi atmosfer.</p></details></div>
+      </article>
+      <article class="card cloud-card" data-search="altostratus menengah lapisan kelabu matahari samar">
+        <img src="media/altostratus.jpg" alt="Lapisan awan kelabu">
+        <div class="card-body"><span class="tag">Awan menengah</span><h2>Altostratus</h2><p>Lapisan awan luas berwarna kelabu atau kebiruan yang membuat Matahari tampak samar.</p>
+        <details><summary>Pelajari lebih lanjut</summary><p>Altostratus sering menutupi sebagian besar langit dan dapat berkaitan dengan sistem cuaca yang meluas.</p></details></div>
+      </article>
+      <article class="card cloud-card" data-search="nimbostratus tebal hujan lapisan kelabu">
+        <img src="media/nimbostratus.jpg" alt="Awan tebal pembawa hujan">
+        <div class="card-body"><span class="tag">Awan menengah / rendah</span><h2>Nimbostratus</h2><p>Awan tebal dan luas yang berkaitan dengan hujan atau salju yang berlangsung lama.</p>
+        <details><summary>Pelajari lebih lanjut</summary><p>Awan ini umumnya tampak gelap dan menutupi langit secara merata, bukan menjulang seperti awan badai.</p></details></div>
+      </article>
+      <article class="card cloud-card" data-search="stratocumulus rendah gumpalan lapisan besar">
+        <img src="media/stracumulus.jpg" alt="Awan berlapis dengan gumpalan">
+        <div class="card-body"><span class="tag">Awan rendah</span><h2>Stratocumulus</h2><p>Gumpalan awan rendah yang membentuk lapisan luas dengan celah di beberapa bagian.</p>
+        <details><summary>Pelajari lebih lanjut</summary><p>Stratocumulus umum terlihat sebagai kumpulan awan besar yang berwarna putih hingga kelabu.</p></details></div>
+      </article>
+      <article class="card cloud-card" data-search="stratus rendah kabut lapisan seragam">
+        <img src="media/kabut.jpg" alt="Awan rendah menyelimuti perbukitan">
+        <div class="card-body"><span class="tag">Awan rendah</span><h2>Stratus</h2><p>Lapisan awan rendah yang seragam dan kadang menyerupai kabut yang terangkat.</p>
+        <details><summary>Pelajari lebih lanjut</summary><p>Stratus dapat membuat langit tampak mendung dan terkadang menghasilkan gerimis ringan.</p></details></div>
+      </article>
+      <article class="card cloud-card" data-search="cumulus rendah kapas gumpalan konveksi">
+        <img src="media/langit-biru.jpg" alt="Awan cumulus putih">
+        <div class="card-body"><span class="tag">Berkembang vertikal</span><h2>Cumulus</h2><p>Awan menggumpal dengan dasar relatif datar dan bagian atas menyerupai kapas.</p>
+        <details><summary>Pelajari lebih lanjut</summary><p>Cumulus kecil sering terbentuk ketika udara hangat naik. Jika pertumbuhan vertikalnya kuat, awan dapat berkembang lebih tinggi.</p></details></div>
+      </article>
+      <article class="card cloud-card" data-search="cumulonimbus badai petir hujan lebat menjulang landasan">
+        <img src="media/cumulonimbus.jpg" alt="Awan badai menjulang">
+        <div class="card-body"><span class="tag">Berkembang vertikal</span><h2>Cumulonimbus</h2><p>Awan menjulang tinggi yang dapat membawa hujan lebat, petir, dan angin kencang.</p>
+        <details><summary>Pelajari lebih lanjut</summary><p>Puncaknya kadang melebar seperti landasan. Jika melihat tanda badai, cari tempat berlindung dan ikuti informasi resmi cuaca.</p></details></div>
+      </article>
+      </div>
+      <p class="empty-state" id="empty-state" hidden>Tidak ada awan yang cocok. Coba kata kunci lain.</p>
+      <p class="note">Sumber lanjutan: <a href="https://www.noaa.gov/jetstream/clouds/ten-basic-clouds" target="_blank" rel="noopener">panduan awan NOAA</a>.</p>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <p>© 2026 Awanpedia · Andika Rafi Hibatullah · Dibuat untuk pembelajaran</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
